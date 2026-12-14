@@ -6,123 +6,123 @@
     "date_timezone": "UTC",
     "definition": "Unique Explorer records bucketed by UTC hour; SUCCESS counts and amountInUsd are aggregated at hour resolution. Earlier hour buckets are retained across snapshots.",
     "duplicates_removed": 0,
-    "excluded_non_success_rows": 2718,
-    "generated_at_utc": "2026-12-12T15:04:23.631298+00:00",
+    "excluded_non_success_rows": 4924,
+    "generated_at_utc": "2026-12-14T14:19:10.877177+00:00",
     "latest_snapshot_pages": 100,
-    "newest_transaction_timestamp": 1797086741,
-    "oldest_transaction_timestamp": 1796764956,
+    "newest_transaction_timestamp": 1797256746,
+    "oldest_transaction_timestamp": 1796920299,
     "page_cap_reached": true,
     "raw_rows": 100000,
-    "series_days_retained": 38,
+    "series_days_retained": 40,
     "series_merge_policy": "per-UTC-day maximum observed across committed snapshots; prevents a shallower refresh from erasing a deeper backfill",
     "skipped_missing_usd_rows": 0,
     "snapshot_files": [
-      "2026-12-12T14-45-49Z-page-0001.json",
-      "2026-12-12T14-45-49Z-page-0002.json",
-      "2026-12-12T14-45-49Z-page-0003.json",
-      "2026-12-12T14-45-49Z-page-0004.json",
-      "2026-12-12T14-45-49Z-page-0005.json",
-      "2026-12-12T14-45-49Z-page-0006.json",
-      "2026-12-12T14-45-49Z-page-0007.json",
-      "2026-12-12T14-45-49Z-page-0008.json",
-      "2026-12-12T14-45-49Z-page-0009.json",
-      "2026-12-12T14-45-49Z-page-0010.json",
-      "2026-12-12T14-45-49Z-page-0011.json",
-      "2026-12-12T14-45-49Z-page-0012.json",
-      "2026-12-12T14-45-49Z-page-0013.json",
-      "2026-12-12T14-45-49Z-page-0014.json",
-      "2026-12-12T14-45-49Z-page-0015.json",
-      "2026-12-12T14-45-49Z-page-0016.json",
-      "2026-12-12T14-45-49Z-page-0017.json",
-      "2026-12-12T14-45-49Z-page-0018.json",
-      "2026-12-12T14-45-49Z-page-0019.json",
-      "2026-12-12T14-45-49Z-page-0020.json",
-      "2026-12-12T14-45-49Z-page-0021.json",
-      "2026-12-12T14-45-49Z-page-0022.json",
-      "2026-12-12T14-45-49Z-page-0023.json",
-      "2026-12-12T14-45-49Z-page-0024.json",
-      "2026-12-12T14-45-49Z-page-0025.json",
-      "2026-12-12T14-45-49Z-page-0026.json",
-      "2026-12-12T14-45-49Z-page-0027.json",
-      "2026-12-12T14-45-49Z-page-0028.json",
-      "2026-12-12T14-45-49Z-page-0029.json",
-      "2026-12-12T14-45-49Z-page-0030.json",
-      "2026-12-12T14-45-49Z-page-0031.json",
-      "2026-12-12T14-45-49Z-page-0032.json",
-      "2026-12-12T14-45-49Z-page-0033.json",
-      "2026-12-12T14-45-49Z-page-0034.json",
-      "2026-12-12T14-45-49Z-page-0035.json",
-      "2026-12-12T14-45-49Z-page-0036.json",
-      "2026-12-12T14-45-49Z-page-0037.json",
-      "2026-12-12T14-45-49Z-page-0038.json",
-      "2026-12-12T14-45-49Z-page-0039.json",
-      "2026-12-12T14-45-49Z-page-0040.json",
-      "2026-12-12T14-45-49Z-page-0041.json",
-      "2026-12-12T14-45-49Z-page-0042.json",
-      "2026-12-12T14-45-49Z-page-0043.json",
-      "2026-12-12T14-45-49Z-page-0044.json",
-      "2026-12-12T14-45-49Z-page-0045.json",
-      "2026-12-12T14-45-49Z-page-0046.json",
-      "2026-12-12T14-45-49Z-page-0047.json",
-      "2026-12-12T14-45-49Z-page-0048.json",
-      "2026-12-12T14-45-49Z-page-0049.json",
-      "2026-12-12T14-45-49Z-page-0050.json",
-      "2026-12-12T14-45-49Z-page-0051.json",
-      "2026-12-12T14-45-49Z-page-0052.json",
-      "2026-12-12T14-45-49Z-page-0053.json",
-      "2026-12-12T14-45-49Z-page-0054.json",
-      "2026-12-12T14-45-49Z-page-0055.json",
-      "2026-12-12T14-45-49Z-page-0056.json",
-      "2026-12-12T14-45-49Z-page-0057.json",
-      "2026-12-12T14-45-49Z-page-0058.json",
-      "2026-12-12T14-45-49Z-page-0059.json",
-      "2026-12-12T14-45-49Z-page-0060.json",
-      "2026-12-12T14-45-49Z-page-0061.json",
-      "2026-12-12T14-45-49Z-page-0062.json",
-      "2026-12-12T14-45-49Z-page-0063.json",
-      "2026-12-12T14-45-49Z-page-0064.json",
-      "2026-12-12T14-45-49Z-page-0065.json",
-      "2026-12-12T14-45-49Z-page-0066.json",
-      "2026-12-12T14-45-49Z-page-0067.json",
-      "2026-12-12T14-45-49Z-page-0068.json",
-      "2026-12-12T14-45-49Z-page-0069.json",
-      "2026-12-12T14-45-49Z-page-0070.json",
-      "2026-12-12T14-45-49Z-page-0071.json",
-      "2026-12-12T14-45-49Z-page-0072.json",
-      "2026-12-12T14-45-49Z-page-0073.json",
-      "2026-12-12T14-45-49Z-page-0074.json",
-      "2026-12-12T14-45-49Z-page-0075.json",
-      "2026-12-12T14-45-49Z-page-0076.json",
-      "2026-12-12T14-45-49Z-page-0077.json",
-      "2026-12-12T14-45-49Z-page-0078.json",
-      "2026-12-12T14-45-49Z-page-0079.json",
-      "2026-12-12T14-45-49Z-page-0080.json",
-      "2026-12-12T14-45-49Z-page-0081.json",
-      "2026-12-12T14-45-49Z-page-0082.json",
-      "2026-12-12T14-45-49Z-page-0083.json",
-      "2026-12-12T14-45-49Z-page-0084.json",
-      "2026-12-12T14-45-49Z-page-0085.json",
-      "2026-12-12T14-45-49Z-page-0086.json",
-      "2026-12-12T14-45-49Z-page-0087.json",
-      "2026-12-12T14-45-49Z-page-0088.json",
-      "2026-12-12T14-45-49Z-page-0089.json",
-      "2026-12-12T14-45-49Z-page-0090.json",
-      "2026-12-12T14-45-49Z-page-0091.json",
-      "2026-12-12T14-45-49Z-page-0092.json",
-      "2026-12-12T14-45-49Z-page-0093.json",
-      "2026-12-12T14-45-49Z-page-0094.json",
-      "2026-12-12T14-45-49Z-page-0095.json",
-      "2026-12-12T14-45-49Z-page-0096.json",
-      "2026-12-12T14-45-49Z-page-0097.json",
-      "2026-12-12T14-45-49Z-page-0098.json",
-      "2026-12-12T14-45-49Z-page-0099.json",
-      "2026-12-12T14-45-49Z-page-0100.json"
+      "2026-12-14T13-59-19Z-page-0001.json",
+      "2026-12-14T13-59-19Z-page-0002.json",
+      "2026-12-14T13-59-19Z-page-0003.json",
+      "2026-12-14T13-59-19Z-page-0004.json",
+      "2026-12-14T13-59-19Z-page-0005.json",
+      "2026-12-14T13-59-19Z-page-0006.json",
+      "2026-12-14T13-59-19Z-page-0007.json",
+      "2026-12-14T13-59-19Z-page-0008.json",
+      "2026-12-14T13-59-19Z-page-0009.json",
+      "2026-12-14T13-59-19Z-page-0010.json",
+      "2026-12-14T13-59-19Z-page-0011.json",
+      "2026-12-14T13-59-19Z-page-0012.json",
+      "2026-12-14T13-59-19Z-page-0013.json",
+      "2026-12-14T13-59-19Z-page-0014.json",
+      "2026-12-14T13-59-19Z-page-0015.json",
+      "2026-12-14T13-59-19Z-page-0016.json",
+      "2026-12-14T13-59-19Z-page-0017.json",
+      "2026-12-14T13-59-19Z-page-0018.json",
+      "2026-12-14T13-59-19Z-page-0019.json",
+      "2026-12-14T13-59-19Z-page-0020.json",
+      "2026-12-14T13-59-19Z-page-0021.json",
+      "2026-12-14T13-59-19Z-page-0022.json",
+      "2026-12-14T13-59-19Z-page-0023.json",
+      "2026-12-14T13-59-19Z-page-0024.json",
+      "2026-12-14T13-59-19Z-page-0025.json",
+      "2026-12-14T13-59-19Z-page-0026.json",
+      "2026-12-14T13-59-19Z-page-0027.json",
+      "2026-12-14T13-59-19Z-page-0028.json",
+      "2026-12-14T13-59-19Z-page-0029.json",
+      "2026-12-14T13-59-19Z-page-0030.json",
+      "2026-12-14T13-59-19Z-page-0031.json",
+      "2026-12-14T13-59-19Z-page-0032.json",
+      "2026-12-14T13-59-19Z-page-0033.json",
+      "2026-12-14T13-59-19Z-page-0034.json",
+      "2026-12-14T13-59-19Z-page-0035.json",
+      "2026-12-14T13-59-19Z-page-0036.json",
+      "2026-12-14T13-59-19Z-page-0037.json",
+      "2026-12-14T13-59-19Z-page-0038.json",
+      "2026-12-14T13-59-19Z-page-0039.json",
+      "2026-12-14T13-59-19Z-page-0040.json",
+      "2026-12-14T13-59-19Z-page-0041.json",
+      "2026-12-14T13-59-19Z-page-0042.json",
+      "2026-12-14T13-59-19Z-page-0043.json",
+      "2026-12-14T13-59-19Z-page-0044.json",
+      "2026-12-14T13-59-19Z-page-0045.json",
+      "2026-12-14T13-59-19Z-page-0046.json",
+      "2026-12-14T13-59-19Z-page-0047.json",
+      "2026-12-14T13-59-19Z-page-0048.json",
+      "2026-12-14T13-59-19Z-page-0049.json",
+      "2026-12-14T13-59-19Z-page-0050.json",
+      "2026-12-14T13-59-19Z-page-0051.json",
+      "2026-12-14T13-59-19Z-page-0052.json",
+      "2026-12-14T13-59-19Z-page-0053.json",
+      "2026-12-14T13-59-19Z-page-0054.json",
+      "2026-12-14T13-59-19Z-page-0055.json",
+      "2026-12-14T13-59-19Z-page-0056.json",
+      "2026-12-14T13-59-19Z-page-0057.json",
+      "2026-12-14T13-59-19Z-page-0058.json",
+      "2026-12-14T13-59-19Z-page-0059.json",
+      "2026-12-14T13-59-19Z-page-0060.json",
+      "2026-12-14T13-59-19Z-page-0061.json",
+      "2026-12-14T13-59-19Z-page-0062.json",
+      "2026-12-14T13-59-19Z-page-0063.json",
+      "2026-12-14T13-59-19Z-page-0064.json",
+      "2026-12-14T13-59-19Z-page-0065.json",
+      "2026-12-14T13-59-19Z-page-0066.json",
+      "2026-12-14T13-59-19Z-page-0067.json",
+      "2026-12-14T13-59-19Z-page-0068.json",
+      "2026-12-14T13-59-19Z-page-0069.json",
+      "2026-12-14T13-59-19Z-page-0070.json",
+      "2026-12-14T13-59-19Z-page-0071.json",
+      "2026-12-14T13-59-19Z-page-0072.json",
+      "2026-12-14T13-59-19Z-page-0073.json",
+      "2026-12-14T13-59-19Z-page-0074.json",
+      "2026-12-14T13-59-19Z-page-0075.json",
+      "2026-12-14T13-59-19Z-page-0076.json",
+      "2026-12-14T13-59-19Z-page-0077.json",
+      "2026-12-14T13-59-19Z-page-0078.json",
+      "2026-12-14T13-59-19Z-page-0079.json",
+      "2026-12-14T13-59-19Z-page-0080.json",
+      "2026-12-14T13-59-19Z-page-0081.json",
+      "2026-12-14T13-59-19Z-page-0082.json",
+      "2026-12-14T13-59-19Z-page-0083.json",
+      "2026-12-14T13-59-19Z-page-0084.json",
+      "2026-12-14T13-59-19Z-page-0085.json",
+      "2026-12-14T13-59-19Z-page-0086.json",
+      "2026-12-14T13-59-19Z-page-0087.json",
+      "2026-12-14T13-59-19Z-page-0088.json",
+      "2026-12-14T13-59-19Z-page-0089.json",
+      "2026-12-14T13-59-19Z-page-0090.json",
+      "2026-12-14T13-59-19Z-page-0091.json",
+      "2026-12-14T13-59-19Z-page-0092.json",
+      "2026-12-14T13-59-19Z-page-0093.json",
+      "2026-12-14T13-59-19Z-page-0094.json",
+      "2026-12-14T13-59-19Z-page-0095.json",
+      "2026-12-14T13-59-19Z-page-0096.json",
+      "2026-12-14T13-59-19Z-page-0097.json",
+      "2026-12-14T13-59-19Z-page-0098.json",
+      "2026-12-14T13-59-19Z-page-0099.json",
+      "2026-12-14T13-59-19Z-page-0100.json"
     ],
     "snapshot_pages_retained": 100,
     "source": "intents_explorer",
     "source_scope": "public 1Click swap transactions returned by Explorer API",
-    "success_rate_pct": 97.282,
-    "successful_rows": 97282,
+    "success_rate_pct": 95.076,
+    "successful_rows": 95076,
     "unique_rows": 100000,
     "unit": "hourly_activity"
   },
@@ -6143,10 +6143,10 @@
       },
       "2026-12-11T22:00Z": {
         "non_success_records": 48,
-        "success_rate_pct": 95.3668,
-        "successful_transactions": 988,
-        "unique_records": 1036,
-        "volume_usd": 1582382.4286129817
+        "success_rate_pct": 95.3713,
+        "successful_transactions": 989,
+        "unique_records": 1037,
+        "volume_usd": 1582483.3327541717
       },
       "2026-12-11T23:00Z": {
         "non_success_records": 31,
@@ -6164,10 +6164,10 @@
       },
       "2026-12-12T01:00Z": {
         "non_success_records": 53,
-        "success_rate_pct": 92.1013,
-        "successful_transactions": 618,
-        "unique_records": 671,
-        "volume_usd": 1021230.952896157
+        "success_rate_pct": 92.1248,
+        "successful_transactions": 620,
+        "unique_records": 673,
+        "volume_usd": 1021290.963247131
       },
       "2026-12-12T02:00Z": {
         "non_success_records": 51,
@@ -6177,10 +6177,10 @@
         "volume_usd": 612305.4889789781
       },
       "2026-12-12T03:00Z": {
-        "non_success_records": 54,
-        "success_rate_pct": 91.6409,
+        "non_success_records": 55,
+        "success_rate_pct": 91.4992,
         "successful_transactions": 592,
-        "unique_records": 646,
+        "unique_records": 647,
         "volume_usd": 917674.7559254399
       },
       "2026-12-12T04:00Z": {
@@ -6191,18 +6191,18 @@
         "volume_usd": 1412126.8714264687
       },
       "2026-12-12T05:00Z": {
-        "non_success_records": 52,
-        "success_rate_pct": 92.9155,
-        "successful_transactions": 682,
-        "unique_records": 734,
-        "volume_usd": 1708799.3822173118
+        "non_success_records": 53,
+        "success_rate_pct": 92.8087,
+        "successful_transactions": 684,
+        "unique_records": 737,
+        "volume_usd": 1708954.5231976716
       },
       "2026-12-12T06:00Z": {
-        "non_success_records": 28,
-        "success_rate_pct": 96.3012,
-        "successful_transactions": 729,
-        "unique_records": 757,
-        "volume_usd": 2187959.2979081026
+        "non_success_records": 29,
+        "success_rate_pct": 96.1842,
+        "successful_transactions": 731,
+        "unique_records": 760,
+        "volume_usd": 2188023.8617603225
       },
       "2026-12-12T07:00Z": {
         "non_success_records": 46,
@@ -6219,18 +6219,18 @@
         "volume_usd": 1906948.804622859
       },
       "2026-12-12T09:00Z": {
-        "non_success_records": 50,
-        "success_rate_pct": 94.99,
+        "non_success_records": 52,
+        "success_rate_pct": 94.8,
         "successful_transactions": 948,
-        "unique_records": 998,
+        "unique_records": 1000,
         "volume_usd": 3363850.7191428053
       },
       "2026-12-12T10:00Z": {
         "non_success_records": 53,
-        "success_rate_pct": 94.9379,
-        "successful_transactions": 994,
-        "unique_records": 1047,
-        "volume_usd": 1868317.1959992396
+        "success_rate_pct": 94.9476,
+        "successful_transactions": 996,
+        "unique_records": 1049,
+        "volume_usd": 1868386.4112366077
       },
       "2026-12-12T11:00Z": {
         "non_success_records": 54,
@@ -6248,17 +6248,346 @@
       },
       "2026-12-12T13:00Z": {
         "non_success_records": 27,
-        "success_rate_pct": 97.7959,
-        "successful_transactions": 1198,
-        "unique_records": 1225,
-        "volume_usd": 1251710.341019397
+        "success_rate_pct": 97.7977,
+        "successful_transactions": 1199,
+        "unique_records": 1226,
+        "volume_usd": 1253798.2415129368
       },
       "2026-12-12T14:00Z": {
-        "non_success_records": 74,
-        "success_rate_pct": 92.4797,
-        "successful_transactions": 910,
-        "unique_records": 984,
-        "volume_usd": 557715.1690736165
+        "non_success_records": 59,
+        "success_rate_pct": 95.8567,
+        "successful_transactions": 1365,
+        "unique_records": 1424,
+        "volume_usd": 1706723.3719244988
+      },
+      "2026-12-12T15:00Z": {
+        "non_success_records": 53,
+        "success_rate_pct": 96.2518,
+        "successful_transactions": 1361,
+        "unique_records": 1414,
+        "volume_usd": 882483.1967824583
+      },
+      "2026-12-12T16:00Z": {
+        "non_success_records": 50,
+        "success_rate_pct": 96.4539,
+        "successful_transactions": 1360,
+        "unique_records": 1410,
+        "volume_usd": 1150171.5104721738
+      },
+      "2026-12-12T17:00Z": {
+        "non_success_records": 51,
+        "success_rate_pct": 96.0557,
+        "successful_transactions": 1242,
+        "unique_records": 1293,
+        "volume_usd": 1245954.7135646204
+      },
+      "2026-12-12T18:00Z": {
+        "non_success_records": 53,
+        "success_rate_pct": 95.6017,
+        "successful_transactions": 1152,
+        "unique_records": 1205,
+        "volume_usd": 825181.083602017
+      },
+      "2026-12-12T19:00Z": {
+        "non_success_records": 56,
+        "success_rate_pct": 95.4875,
+        "successful_transactions": 1185,
+        "unique_records": 1241,
+        "volume_usd": 1007315.8958507398
+      },
+      "2026-12-12T20:00Z": {
+        "non_success_records": 30,
+        "success_rate_pct": 97.0732,
+        "successful_transactions": 995,
+        "unique_records": 1025,
+        "volume_usd": 941048.8214721917
+      },
+      "2026-12-12T21:00Z": {
+        "non_success_records": 54,
+        "success_rate_pct": 94.9343,
+        "successful_transactions": 1012,
+        "unique_records": 1066,
+        "volume_usd": 2686318.994034868
+      },
+      "2026-12-12T22:00Z": {
+        "non_success_records": 49,
+        "success_rate_pct": 94.5006,
+        "successful_transactions": 842,
+        "unique_records": 891,
+        "volume_usd": 1106435.5633403847
+      },
+      "2026-12-12T23:00Z": {
+        "non_success_records": 64,
+        "success_rate_pct": 92.6182,
+        "successful_transactions": 803,
+        "unique_records": 867,
+        "volume_usd": 638591.2047147466
+      },
+      "2026-12-13T00:00Z": {
+        "non_success_records": 52,
+        "success_rate_pct": 92.5608,
+        "successful_transactions": 647,
+        "unique_records": 699,
+        "volume_usd": 1405376.9946350192
+      },
+      "2026-12-13T01:00Z": {
+        "non_success_records": 58,
+        "success_rate_pct": 91.7024,
+        "successful_transactions": 641,
+        "unique_records": 699,
+        "volume_usd": 1031327.778633171
+      },
+      "2026-12-13T02:00Z": {
+        "non_success_records": 47,
+        "success_rate_pct": 92.7803,
+        "successful_transactions": 604,
+        "unique_records": 651,
+        "volume_usd": 1264761.008009924
+      },
+      "2026-12-13T03:00Z": {
+        "non_success_records": 31,
+        "success_rate_pct": 95.0949,
+        "successful_transactions": 601,
+        "unique_records": 632,
+        "volume_usd": 1302024.0947231206
+      },
+      "2026-12-13T04:00Z": {
+        "non_success_records": 53,
+        "success_rate_pct": 91.3821,
+        "successful_transactions": 562,
+        "unique_records": 615,
+        "volume_usd": 704254.7020372236
+      },
+      "2026-12-13T05:00Z": {
+        "non_success_records": 57,
+        "success_rate_pct": 92.3387,
+        "successful_transactions": 687,
+        "unique_records": 744,
+        "volume_usd": 1203688.5981259246
+      },
+      "2026-12-13T06:00Z": {
+        "non_success_records": 60,
+        "success_rate_pct": 92.6199,
+        "successful_transactions": 753,
+        "unique_records": 813,
+        "volume_usd": 1598716.3392510603
+      },
+      "2026-12-13T07:00Z": {
+        "non_success_records": 55,
+        "success_rate_pct": 94.1614,
+        "successful_transactions": 887,
+        "unique_records": 942,
+        "volume_usd": 1746512.2937105484
+      },
+      "2026-12-13T08:00Z": {
+        "non_success_records": 56,
+        "success_rate_pct": 94.4664,
+        "successful_transactions": 956,
+        "unique_records": 1012,
+        "volume_usd": 959375.6009190982
+      },
+      "2026-12-13T09:00Z": {
+        "non_success_records": 107,
+        "success_rate_pct": 90.7118,
+        "successful_transactions": 1045,
+        "unique_records": 1152,
+        "volume_usd": 878449.1777578382
+      },
+      "2026-12-13T10:00Z": {
+        "non_success_records": 30,
+        "success_rate_pct": 97.1401,
+        "successful_transactions": 1019,
+        "unique_records": 1049,
+        "volume_usd": 905183.4606185692
+      },
+      "2026-12-13T11:00Z": {
+        "non_success_records": 101,
+        "success_rate_pct": 91.9714,
+        "successful_transactions": 1157,
+        "unique_records": 1258,
+        "volume_usd": 1167807.9486227003
+      },
+      "2026-12-13T12:00Z": {
+        "non_success_records": 77,
+        "success_rate_pct": 94.2322,
+        "successful_transactions": 1258,
+        "unique_records": 1335,
+        "volume_usd": 1104931.7038516656
+      },
+      "2026-12-13T13:00Z": {
+        "non_success_records": 73,
+        "success_rate_pct": 94.8337,
+        "successful_transactions": 1340,
+        "unique_records": 1413,
+        "volume_usd": 1596765.0985372248
+      },
+      "2026-12-13T14:00Z": {
+        "non_success_records": 79,
+        "success_rate_pct": 94.122,
+        "successful_transactions": 1265,
+        "unique_records": 1344,
+        "volume_usd": 1286252.801616337
+      },
+      "2026-12-13T15:00Z": {
+        "non_success_records": 85,
+        "success_rate_pct": 93.8092,
+        "successful_transactions": 1288,
+        "unique_records": 1373,
+        "volume_usd": 1011655.2926542077
+      },
+      "2026-12-13T16:00Z": {
+        "non_success_records": 59,
+        "success_rate_pct": 95.5672,
+        "successful_transactions": 1272,
+        "unique_records": 1331,
+        "volume_usd": 2190303.1934005283
+      },
+      "2026-12-13T17:00Z": {
+        "non_success_records": 43,
+        "success_rate_pct": 96.7251,
+        "successful_transactions": 1270,
+        "unique_records": 1313,
+        "volume_usd": 1929429.2286836763
+      },
+      "2026-12-13T18:00Z": {
+        "non_success_records": 58,
+        "success_rate_pct": 95.7227,
+        "successful_transactions": 1298,
+        "unique_records": 1356,
+        "volume_usd": 2091276.7993072069
+      },
+      "2026-12-13T19:00Z": {
+        "non_success_records": 51,
+        "success_rate_pct": 95.9556,
+        "successful_transactions": 1210,
+        "unique_records": 1261,
+        "volume_usd": 1706871.3072811144
+      },
+      "2026-12-13T20:00Z": {
+        "non_success_records": 58,
+        "success_rate_pct": 94.8808,
+        "successful_transactions": 1075,
+        "unique_records": 1133,
+        "volume_usd": 1448681.285546308
+      },
+      "2026-12-13T21:00Z": {
+        "non_success_records": 50,
+        "success_rate_pct": 95.0446,
+        "successful_transactions": 959,
+        "unique_records": 1009,
+        "volume_usd": 949488.9708178793
+      },
+      "2026-12-13T22:00Z": {
+        "non_success_records": 50,
+        "success_rate_pct": 94.7808,
+        "successful_transactions": 908,
+        "unique_records": 958,
+        "volume_usd": 788354.3563888362
+      },
+      "2026-12-13T23:00Z": {
+        "non_success_records": 46,
+        "success_rate_pct": 94.491,
+        "successful_transactions": 789,
+        "unique_records": 835,
+        "volume_usd": 789149.7413458511
+      },
+      "2026-12-14T00:00Z": {
+        "non_success_records": 32,
+        "success_rate_pct": 95.4286,
+        "successful_transactions": 668,
+        "unique_records": 700,
+        "volume_usd": 742947.7845878572
+      },
+      "2026-12-14T01:00Z": {
+        "non_success_records": 58,
+        "success_rate_pct": 91.4201,
+        "successful_transactions": 618,
+        "unique_records": 676,
+        "volume_usd": 1455721.5168768705
+      },
+      "2026-12-14T02:00Z": {
+        "non_success_records": 56,
+        "success_rate_pct": 92.1348,
+        "successful_transactions": 656,
+        "unique_records": 712,
+        "volume_usd": 1394539.6948295657
+      },
+      "2026-12-14T03:00Z": {
+        "non_success_records": 58,
+        "success_rate_pct": 91.6427,
+        "successful_transactions": 636,
+        "unique_records": 694,
+        "volume_usd": 899322.5469556026
+      },
+      "2026-12-14T04:00Z": {
+        "non_success_records": 52,
+        "success_rate_pct": 92.2039,
+        "successful_transactions": 615,
+        "unique_records": 667,
+        "volume_usd": 1089244.193974777
+      },
+      "2026-12-14T05:00Z": {
+        "non_success_records": 56,
+        "success_rate_pct": 92.4324,
+        "successful_transactions": 684,
+        "unique_records": 740,
+        "volume_usd": 3116114.544376968
+      },
+      "2026-12-14T06:00Z": {
+        "non_success_records": 50,
+        "success_rate_pct": 94.1176,
+        "successful_transactions": 800,
+        "unique_records": 850,
+        "volume_usd": 1512266.303307106
+      },
+      "2026-12-14T07:00Z": {
+        "non_success_records": 29,
+        "success_rate_pct": 97.0618,
+        "successful_transactions": 958,
+        "unique_records": 987,
+        "volume_usd": 803596.9287046423
+      },
+      "2026-12-14T08:00Z": {
+        "non_success_records": 70,
+        "success_rate_pct": 93.9394,
+        "successful_transactions": 1085,
+        "unique_records": 1155,
+        "volume_usd": 2487244.4244557335
+      },
+      "2026-12-14T09:00Z": {
+        "non_success_records": 64,
+        "success_rate_pct": 95.1916,
+        "successful_transactions": 1267,
+        "unique_records": 1331,
+        "volume_usd": 3032525.4756719302
+      },
+      "2026-12-14T10:00Z": {
+        "non_success_records": 65,
+        "success_rate_pct": 95.057,
+        "successful_transactions": 1250,
+        "unique_records": 1315,
+        "volume_usd": 1676527.305653427
+      },
+      "2026-12-14T11:00Z": {
+        "non_success_records": 52,
+        "success_rate_pct": 96.1624,
+        "successful_transactions": 1303,
+        "unique_records": 1355,
+        "volume_usd": 2650129.51329326
+      },
+      "2026-12-14T12:00Z": {
+        "non_success_records": 56,
+        "success_rate_pct": 95.9567,
+        "successful_transactions": 1329,
+        "unique_records": 1385,
+        "volume_usd": 1492642.5969703863
+      },
+      "2026-12-14T13:00Z": {
+        "non_success_records": 85,
+        "success_rate_pct": 93.6042,
+        "successful_transactions": 1244,
+        "unique_records": 1329,
+        "volume_usd": 1719801.113797065
       }
     }
   }
