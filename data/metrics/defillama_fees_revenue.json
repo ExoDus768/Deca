@@ -10,17 +10,17 @@
       "This source covers all Intents integrators and therefore does not have identical scope to the public 1Click Explorer sample."
     ],
     "date_timezone": "UTC",
-    "defillama_intents_fees_days": 583,
-    "defillama_intents_fees_snapshot": "2026-12-14.json",
-    "defillama_intents_holders_revenue_days": 583,
-    "defillama_intents_holders_revenue_snapshot": "2026-12-14.json",
-    "defillama_intents_protocol_revenue_days": 583,
-    "defillama_intents_protocol_revenue_snapshot": "2026-12-14.json",
-    "defillama_intents_revenue_days": 583,
-    "defillama_intents_revenue_snapshot": "2026-12-14.json",
-    "defillama_intents_supply_side_revenue_days": 583,
-    "defillama_intents_supply_side_revenue_snapshot": "2026-12-14.json",
-    "generated_at_utc": "2026-12-14T14:19:11.202497+00:00",
+    "defillama_intents_fees_days": 584,
+    "defillama_intents_fees_snapshot": "2026-12-15.json",
+    "defillama_intents_holders_revenue_days": 584,
+    "defillama_intents_holders_revenue_snapshot": "2026-12-15.json",
+    "defillama_intents_protocol_revenue_days": 584,
+    "defillama_intents_protocol_revenue_snapshot": "2026-12-15.json",
+    "defillama_intents_revenue_days": 584,
+    "defillama_intents_revenue_snapshot": "2026-12-15.json",
+    "defillama_intents_supply_side_revenue_days": 584,
+    "defillama_intents_supply_side_revenue_snapshot": "2026-12-15.json",
+    "generated_at_utc": "2026-12-15T19:46:29.484410+00:00",
     "methodology_url": "https://docs.llama.fi/analysts/data-definitions",
     "source": "DefiLlama",
     "source_scope": "NEAR Intents-specific fee adapter; all integrators, not only public 1Click Explorer transactions",
@@ -611,7 +611,8 @@
       "2026-12-10": 276800.0,
       "2026-12-11": 243289.0,
       "2026-12-12": 181540.0,
-      "2026-12-13": 195264.0
+      "2026-12-13": 195227.0,
+      "2026-12-14": 340081.0
     },
     "defillama_intents_holders_revenue": {
       "2025-05-10": 0.0,
@@ -1196,7 +1197,8 @@
       "2026-12-10": 55889.0,
       "2026-12-11": 42319.0,
       "2026-12-12": 44259.0,
-      "2026-12-13": 44559.0
+      "2026-12-13": 44751.0,
+      "2026-12-14": 85727.0
     },
     "defillama_intents_protocol_revenue": {
       "2025-05-10": 0.0,
@@ -1781,7 +1783,8 @@
       "2026-12-10": 0.0,
       "2026-12-11": 0.0,
       "2026-12-12": 0.0,
-      "2026-12-13": 0.0
+      "2026-12-13": 0.0,
+      "2026-12-14": 0.0
     },
     "defillama_intents_revenue": {
       "2025-05-10": 0.0,
@@ -2366,7 +2369,8 @@
       "2026-12-10": 55889.0,
       "2026-12-11": 42319.0,
       "2026-12-12": 44259.0,
-      "2026-12-13": 44559.0
+      "2026-12-13": 44751.0,
+      "2026-12-14": 85727.0
     },
     "defillama_intents_supply_side_revenue": {
       "2025-05-10": 1.0,
@@ -2951,7 +2955,8 @@
       "2026-12-10": 220911.0,
       "2026-12-11": 200970.0,
       "2026-12-12": 137281.0,
-      "2026-12-13": 150705.0
+      "2026-12-13": 150476.0,
+      "2026-12-14": 254354.0
     }
   }
 }
