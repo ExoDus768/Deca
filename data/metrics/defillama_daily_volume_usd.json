@@ -5,9 +5,9 @@
     "comparison_note": "Context only: DefiLlama's DEX volume scope is broader and is not assumed to match public 1Click Explorer rows. Do not calculate a reconciliation gap from these series.",
     "date_timezone": "UTC",
     "definition": "Daily DEX volume from DefiLlama's NEAR Intents protocol summary totalDataChart.",
-    "generated_at_utc": "2026-12-18T05:36:25.316740+00:00",
+    "generated_at_utc": "2026-12-19T05:28:58.348090+00:00",
     "methodology_url": "https://docs.llama.fi/analysts/data-definitions",
-    "snapshot_file": "2026-12-18.json",
+    "snapshot_file": "2026-12-19.json",
     "source": "defillama_intents",
     "source_scope": "DefiLlama-reported NEAR Intents DEX spot-swap volume",
     "status": "available",
@@ -750,7 +750,10 @@
       "2026-12-12": 103930032.0,
       "2026-12-13": 91661066.0,
       "2026-12-14": 168499533.0,
-      "2026-12-17": 138646983.0
+      "2026-12-15": 172941846.0,
+      "2026-12-16": 160437775.0,
+      "2026-12-17": 138646983.0,
+      "2026-12-18": 120631320.0
     }
   }
 }
